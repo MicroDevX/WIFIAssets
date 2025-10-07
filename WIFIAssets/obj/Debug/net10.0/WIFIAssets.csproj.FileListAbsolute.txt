@@ -1,0 +1,14 @@
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\bin\Debug\net10.0\WIFIAssets.exe
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\bin\Debug\net10.0\WIFIAssets.deps.json
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\bin\Debug\net10.0\WIFIAssets.runtimeconfig.json
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\bin\Debug\net10.0\WIFIAssets.dll
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\bin\Debug\net10.0\WIFIAssets.pdb
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\obj\Debug\net10.0\WIFIAssets.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\obj\Debug\net10.0\WIFIAssets.AssemblyInfoInputs.cache
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\obj\Debug\net10.0\WIFIAssets.AssemblyInfo.cs
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\obj\Debug\net10.0\WIFIAssets.csproj.CoreCompileInputs.cache
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\obj\Debug\net10.0\WIFIAssets.dll
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\obj\Debug\net10.0\refint\WIFIAssets.dll
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\obj\Debug\net10.0\WIFIAssets.pdb
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\obj\Debug\net10.0\WIFIAssets.genruntimeconfig.cache
+C:\Users\Hisham\Desktop\WIFIAssets\WIFIAssets\obj\Debug\net10.0\ref\WIFIAssets.dll
